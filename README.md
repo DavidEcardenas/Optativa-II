@@ -62,7 +62,6 @@ La Actividad 4 materializa ese diseño en un **vertical slice ejecutable** y doc
 | [Comparación de alternativas](./docs/actividad-2/04-comparacion-de-alternativas.md) | Tres alternativas con criterios ponderados |
 | [ADR-001](./docs/actividad-2/05-adr-001-estructura-del-sistema.md) | Decisión, alternativas, justificación, riesgos y trade-offs |
 | [Criterios de verificación](./docs/actividad-2/06-criterios-de-verificacion.md) | Criterios verificables de la decisión |
-| [Guion del video](./docs/actividad-2/07-guion-video.md) | Apoyo para la sustentación |
 
 ### Diseño y dominio
 
